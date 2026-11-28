@@ -2,12 +2,13 @@
 ./harness
 ./Architecture and Pocketbase.md
 ./Django Academic Platform.md
-./Django n DRF - A Complete Beginner's Guide.md
 ./Django-bonsai.md
 ./Django_by_ornith.md
+./Django n DRF - A Complete Beginner's Guide.md
+./Learn MCP.md
+./n8n roadmap.md
 ./Nix Development Environments.md
 ./PyRunner.md
 ./SQL_databases_v1.md
 ./SQL_databases_v2.md
 ./The Complete Harness and Skills Tutorial.md
-./n8n roadmap.md
