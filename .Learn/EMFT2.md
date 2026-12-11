@@ -87,7 +87,7 @@ Advanced practical hollow-pipe waveguide technology for microwave transmission.
 
 The major historical transition was:
 
-\\[ \boxed{ \text{Electricity and Magnetism} \rightarrow \text{Electromagnetic Fields} \rightarrow \text{Electromagnetic Waves} \rightarrow \text{Wireless Communication} } \\]
+$$ \boxed{ \text{Electricity and Magnetism} \rightarrow \text{Electromagnetic Fields} \rightarrow \text{Electromagnetic Waves} \rightarrow \text{Wireless Communication} } $$
 
 Let's understand the mathematical foundations behind this development.
 
@@ -108,7 +108,7 @@ The SI unit of electric charge is the coulomb (C).
 
 The elementary charge is:
 
-\\[ e=1.602176634\times10^{-19}\ C \\]
+$$ e=1.602176634\times10^{-19}\ C $$
 
 A proton carries \\(+e\\), while an electron carries \\(-e\\).
 
@@ -124,23 +124,23 @@ Consider two point charges \\(q_1\\) and \\(q_2\\), separated by a distance \\(r
 
 The electrostatic force is:
 
-\\[ \boxed{ F=\frac{1}{4\pi\epsilon} \frac{|q_1q_2|}{r^2} } \\]
+$$ \boxed{ F=\frac{1}{4\pi\epsilon} \frac{|q_1q_2|}{r^2} } $$
 
 For vacuum:
 
-\\[ \epsilon=\epsilon_0 \\]
+$$ \epsilon=\epsilon_0 $$
 
 Where:
 
-\\[ \epsilon_0=8.854\times10^{-12}\ F/m \\]
+$$ \epsilon_0=8.854\times10^{-12}\ F/m $$
 
 Therefore:
 
-\\[ F=\frac{1}{4\pi\epsilon_0} \frac{|q_1q_2|}{r^2} \\]
+$$ F=\frac{1}{4\pi\epsilon_0} \frac{|q_1q_2|}{r^2} $$
 
 The proportionality constant is approximately:
 
-\\[ \frac{1}{4\pi\epsilon_0} =8.99\times10^9 \\]
+$$ \frac{1}{4\pi\epsilon_0} =8.99\times10^9 $$
 
 ### **3.3 Why is Coulomb's law important?**
 
@@ -150,15 +150,15 @@ Instead of calculating the force between every possible pair of charges, we can 
 
 The electric field is defined as:
 
-\\[ \boxed{ \vec E=\frac{\vec F}{q} } \\]
+$$ \boxed{ \vec E=\frac{\vec F}{q} } $$
 
 Therefore, for a point charge \\(Q\\):
 
-\\[ \boxed{ \vec E= \frac{1}{4\pi\epsilon_0} \frac{Q}{r^2}\hat r } \\]
+$$ \boxed{ \vec E= \frac{1}{4\pi\epsilon_0} \frac{Q}{r^2}\hat r } $$
 
 The electric field is measured in:
 
-\\[ N/C \quad \text{or} \quad V/m \\]
+$$ N/C \quad \text{or} \quad V/m $$
 
 [Effects of electric fields - Student Academic Success](https://images.openai.com/static-rsc-4/mHSXc-y4sygufFKjKB0FRoKZoBUOIDnDyjeSIPiULyGvOUXE3IREcvlUjpCZcPpb464kr-Xof1v52JqOcarUBT4DMMyUwyrQzgF38sBedfuIIohAyygk31QvMV8xeOvJW_qo_KeOLou9gEBSjtlvXnYSHfNIisZefJy1n9MzXjM?purpose=inline)
 
@@ -180,11 +180,11 @@ Electric flux measures the total electric field passing through a surface.
 
 For a uniform electric field:
 
-\\[ \Phi_E=EA\cos\theta \\]
+$$ \Phi_E=EA\cos\theta $$
 
 For a nonuniform field:
 
-\\[ \boxed{ \Phi_E=\oint_S\vec E\cdot d\vec A } \\]
+$$ \boxed{ \Phi_E=\oint_S\vec E\cdot d\vec A } $$
 
 Where:
 
@@ -196,11 +196,11 @@ Where:
 
 Gauss's law states that the total electric flux through a closed surface is proportional to the enclosed charge.
 
-\\[ \boxed{ \oint_S\vec E\cdot d\vec A = \frac{Q\_{\text{enclosed}}}{\epsilon_0} } \\]
+$$ \boxed{ \oint_S\vec E\cdot d\vec A = \frac{Q\_{\text{enclosed}}}{\epsilon_0} } $$
 
 In differential form:
 
-\\[ \boxed{ \nabla\cdot\vec E=\frac{\rho}{\epsilon_0} } \\]
+$$ \boxed{ \nabla\cdot\vec E=\frac{\rho}{\epsilon_0} } $$
 
 Where \\(\rho\\) is volume charge density.
 
@@ -216,19 +216,19 @@ By symmetry, the electric field has constant magnitude over the spherical surfac
 
 Therefore:
 
-\\[ \oint_S\vec E\cdot d\vec A = E\oint_SdA \\]
+$$ \oint_S\vec E\cdot d\vec A = E\oint_SdA $$
 
 Since the surface area of a sphere is:
 
-\\[ A=4\pi r^2 \\]
+$$ A=4\pi r^2 $$
 
 We obtain:
 
-\\[ E(4\pi r^2)=\frac{Q}{\epsilon_0} \\]
+$$ E(4\pi r^2)=\frac{Q}{\epsilon_0} $$
 
 Therefore:
 
-\\[ \boxed{ E=\frac{Q}{4\pi\epsilon_0r^2} } \\]
+$$ \boxed{ E=\frac{Q}{4\pi\epsilon_0r^2} } $$
 
 This reproduces Coulomb's law.
 
@@ -249,11 +249,11 @@ What is the mathematical connection?
 
 The potential difference between two points is the negative line integral of the electric field:
 
-\\[ \boxed{ V_B-V_A= -\int_A^B\vec E\cdot d\vec l } \\]
+$$ \boxed{ V_B-V_A= -\int_A^B\vec E\cdot d\vec l } $$
 
 For an electrostatic field:
 
-\\[ \boxed{ \vec E=-\nabla V } \\]
+$$ \boxed{ \vec E=-\nabla V } $$
 
 This equation is extremely important.
 
@@ -263,25 +263,25 @@ It means that the electric field points in the direction of decreasing electric 
 
 For a point charge:
 
-\\[ E=\frac{Q}{4\pi\epsilon_0r^2} \\]
+$$ E=\frac{Q}{4\pi\epsilon_0r^2} $$
 
 Assuming zero potential at infinity:
 
-\\[ V(r)=-\int\_\infty^r E\\,dr \\]
+$$ V(r)=-\int\_\infty^r E\\,dr $$
 
 Therefore:
 
-\\[ V(r)= -\int\_\infty^r \frac{Q}{4\pi\epsilon_0r^2}\\,dr \\]
+$$ V(r)= -\int\_\infty^r \frac{Q}{4\pi\epsilon_0r^2}\\,dr $$
 
 Solving:
 
-\\[ \boxed{ V(r)=\frac{Q}{4\pi\epsilon_0r} } \\]
+$$ \boxed{ V(r)=\frac{Q}{4\pi\epsilon_0r} } $$
 
 Notice the difference:
 
-\\[ E\propto\frac{1}{r^2} \\]
+$$ E\propto\frac{1}{r^2} $$
 
-\\[ V\propto\frac{1}{r} \\]
+$$ V\propto\frac{1}{r} $$
 
 ### **5.2 Why is this useful?**
 
@@ -291,7 +291,7 @@ For many electrostatic problems, solving for potential first is easier than solv
 
 Once potential is known:
 
-\\[ \vec E=-\nabla V \\]
+$$ \vec E=-\nabla V $$
 
 This is widely used in capacitor modelling, semiconductor devices, electrostatic simulation and numerical field analysis.
 
@@ -301,7 +301,7 @@ A capacitor stores energy in an electric field.
 
 For a parallel-plate capacitor:
 
-\\[ \boxed{ C=\frac{\epsilon A}{d} } \\]
+$$ \boxed{ C=\frac{\epsilon A}{d} } $$
 
 Where:
 
@@ -312,25 +312,25 @@ Where:
 
 The electric field between ideal parallel plates is:
 
-\\[ E=\frac{V}{d} \\]
+$$ E=\frac{V}{d} $$
 
 The electric flux density is:
 
-\\[ \boxed{ \vec D=\epsilon\vec E } \\]
+$$ \boxed{ \vec D=\epsilon\vec E } $$
 
 For a linear, isotropic dielectric:
 
-\\[ \epsilon=\epsilon_0\epsilon_r \\]
+$$ \epsilon=\epsilon_0\epsilon_r $$
 
 Where \\(\epsilon_r\\) is relative permittivity.
 
 The electric energy stored is:
 
-\\[ \boxed{ W_E=\frac12CV^2 } \\]
+$$ \boxed{ W_E=\frac12CV^2 } $$
 
 In field form:
 
-\\[ \boxed{ W_E=\frac12\int_V\vec E\cdot\vec D\\,dv } \\]
+$$ \boxed{ W_E=\frac12\int_V\vec E\cdot\vec D\\,dv } $$
 
 This establishes an important concept:
 
@@ -350,7 +350,7 @@ This demonstrated that electric current produces a magnetic field.
 
 It established an important connection:
 
-\\[ \boxed{ \text{Electric current}\rightarrow\text{Magnetic field} } \\]
+$$ \boxed{ \text{Electric current}\rightarrow\text{Magnetic field} } $$
 
 ### **7.2 Magnetic field around a straight conductor**
 
@@ -358,31 +358,31 @@ Consider a long straight wire carrying current \\(I\\).
 
 Using Ampère's circuital law:
 
-\\[ \oint_C\vec H\cdot d\vec l=I\_{\text{enclosed}} \\]
+$$ \oint_C\vec H\cdot d\vec l=I\_{\text{enclosed}} $$
 
 For a circular path of radius \\(r\\), symmetry gives:
 
-\\[ H(2\pi r)=I \\]
+$$ H(2\pi r)=I $$
 
 Therefore:
 
-\\[ \boxed{ H=\frac{I}{2\pi r} } \\]
+$$ \boxed{ H=\frac{I}{2\pi r} } $$
 
 Magnetic flux density is:
 
-\\[ \boxed{ B=\mu H } \\]
+$$ \boxed{ B=\mu H } $$
 
 Thus:
 
-\\[ \boxed{ B=\frac{\mu I}{2\pi r} } \\]
+$$ \boxed{ B=\frac{\mu I}{2\pi r} } $$
 
 Where \\(\mu\\) is magnetic permeability.
 
 In vacuum:
 
-\\[ \mu=\mu_0 \\]
+$$ \mu=\mu_0 $$
 
-\\[ \mu_0\approx4\pi\times10^{-7}\ H/m \\]
+$$ \mu_0\approx4\pi\times10^{-7}\ H/m $$
 
 [What is magnetism? Facts about magnetic fields and magnetic force | Live Science](https://images.openai.com/static-rsc-4/4HlL7nkYGS0Wpta-_Qg6Nq1n3XwYkuccd6KEvpG1Jqp-7OAbB5SuAzVMF1v7lkswriko3KB5NXVU7AucDUM53MEXCMElP-Aj2qIm-YXL8mQCAiB55lKUVoQ6jxJvZCHQb7gyLX0IiJkOJGZC_L3yVHlQoPSC-CEV1Uz1k-gS22M?purpose=inline)
 
@@ -394,11 +394,11 @@ Ampère's law is convenient for highly symmetric current distributions.
 
 For more general current configurations, the Biot–Savart law is useful.
 
-\\[ \boxed{ d\vec B= \frac{\mu_0}{4\pi} \frac{I\\,d\vec l\times\hat r}{r^2} } \\]
+$$ \boxed{ d\vec B= \frac{\mu_0}{4\pi} \frac{I\\,d\vec l\times\hat r}{r^2} } $$
 
 Integrating over the complete conductor:
 
-\\[ \vec B= \frac{\mu_0 I}{4\pi} \int \frac{d\vec l\times\hat r}{r^2} \\]
+$$ \vec B= \frac{\mu_0 I}{4\pi} \int \frac{d\vec l\times\hat r}{r^2} $$
 
 Applications include:
 
@@ -433,11 +433,11 @@ This demonstrates that a changing magnetic flux induces voltage.
 
 Magnetic flux through a surface is:
 
-\\[ \boxed{ \Phi_B=\int_S\vec B\cdot d\vec A } \\]
+$$ \boxed{ \Phi_B=\int_S\vec B\cdot d\vec A } $$
 
 For a uniform field:
 
-\\[ \Phi_B=BA\cos\theta \\]
+$$ \Phi_B=BA\cos\theta $$
 
 Where:
 
@@ -449,7 +449,7 @@ Where:
 
 For a coil with \\(N\\) turns:
 
-\\[ \boxed{ V\_{\text{induced}}=-N\frac{d\Phi_B}{dt} } \\]
+$$ \boxed{ V\_{\text{induced}}=-N\frac{d\Phi_B}{dt} } $$
 
 The negative sign represents Lenz's law.
 
@@ -457,11 +457,11 @@ Lenz's law states that the induced current acts in a direction that opposes the 
 
 In integral form:
 
-\\[ \boxed{ \oint_C\vec E\cdot d\vec l = -\frac{d}{dt} \int_S\vec B\cdot d\vec A } \\]
+$$ \boxed{ \oint_C\vec E\cdot d\vec l = -\frac{d}{dt} \int_S\vec B\cdot d\vec A } $$
 
 In differential form:
 
-\\[ \boxed{ \nabla\times\vec E = -\frac{\partial\vec B}{\partial t} } \\]
+$$ \boxed{ \nabla\times\vec E = -\frac{\partial\vec B}{\partial t} } $$
 
 This is a major transition in electromagnetic theory.
 
@@ -502,7 +502,7 @@ However, the magnetic field around the wire must remain consistent regardless of
 
 Ampère's original law was:
 
-\\[ \oint_C\vec H\cdot d\vec l=I\_{\text{enclosed}} \\]
+$$ \oint_C\vec H\cdot d\vec l=I\_{\text{enclosed}} $$
 
 This works for a steady current, but creates a problem for a charging capacitor.
 
@@ -518,27 +518,27 @@ He introduced the concept of displacement current.
 
 Electric flux density is:
 
-\\[ \vec D=\epsilon\vec E \\]
+$$ \vec D=\epsilon\vec E $$
 
 The displacement current density is:
 
-\\[ \boxed{ \vec J_d=\frac{\partial\vec D}{\partial t} } \\]
+$$ \boxed{ \vec J_d=\frac{\partial\vec D}{\partial t} } $$
 
 For a surface:
 
-\\[ \boxed{ I_d=\frac{d}{dt}\int_S\vec D\cdot d\vec A } \\]
+$$ \boxed{ I_d=\frac{d}{dt}\int_S\vec D\cdot d\vec A } $$
 
 For a linear dielectric with constant permittivity:
 
-\\[ I_d=\epsilon\frac{d\Phi_E}{dt} \\]
+$$ I_d=\epsilon\frac{d\Phi_E}{dt} $$
 
 The modified Ampère's law becomes:
 
-\\[ \boxed{ \oint_C\vec H\cdot d\vec l = I_c+ \frac{d}{dt}\int_S\vec D\cdot d\vec A } \\]
+$$ \boxed{ \oint_C\vec H\cdot d\vec l = I_c+ \frac{d}{dt}\int_S\vec D\cdot d\vec A } $$
 
 In differential form:
 
-\\[ \boxed{ \nabla\times\vec H = \vec J+\frac{\partial\vec D}{\partial t} } \\]
+$$ \boxed{ \nabla\times\vec H = \vec J+\frac{\partial\vec D}{\partial t} } $$
 
 This is the Ampère–Maxwell law.
 
@@ -564,11 +564,11 @@ They can be expressed in integral and differential forms.
 
 Integral form:
 
-\\[ \boxed{ \oint_S\vec D\cdot d\vec A=Q\_{\text{enclosed}} } \\]
+$$ \boxed{ \oint_S\vec D\cdot d\vec A=Q\_{\text{enclosed}} } $$
 
 Differential form:
 
-\\[ \boxed{ \nabla\cdot\vec D=\rho_v } \\]
+$$ \boxed{ \nabla\cdot\vec D=\rho_v } $$
 
 Meaning: electric charges are sources of electric flux.
 
@@ -576,11 +576,11 @@ Meaning: electric charges are sources of electric flux.
 
 Integral form:
 
-\\[ \boxed{ \oint_S\vec B\cdot d\vec A=0 } \\]
+$$ \boxed{ \oint_S\vec B\cdot d\vec A=0 } $$
 
 Differential form:
 
-\\[ \boxed{ \nabla\cdot\vec B=0 } \\]
+$$ \boxed{ \nabla\cdot\vec B=0 } $$
 
 Meaning: isolated magnetic monopoles have not been observed in classical electromagnetism. Magnetic field lines form closed loops.
 
@@ -588,11 +588,11 @@ Meaning: isolated magnetic monopoles have not been observed in classical electro
 
 Integral form:
 
-\\[ \boxed{ \oint_C\vec E\cdot d\vec l = -\frac{d}{dt}\int_S\vec B\cdot d\vec A } \\]
+$$ \boxed{ \oint_C\vec E\cdot d\vec l = -\frac{d}{dt}\int_S\vec B\cdot d\vec A } $$
 
 Differential form:
 
-\\[ \boxed{ \nabla\times\vec E = -\frac{\partial\vec B}{\partial t} } \\]
+$$ \boxed{ \nabla\times\vec E = -\frac{\partial\vec B}{\partial t} } $$
 
 Meaning: a changing magnetic field produces a circulating electric field.
 
@@ -600,11 +600,11 @@ Meaning: a changing magnetic field produces a circulating electric field.
 
 Integral form:
 
-\\[ \boxed{ \oint_C\vec H\cdot d\vec l = \int_S\vec J\cdot d\vec A+ \frac{d}{dt}\int_S\vec D\cdot d\vec A } \\]
+$$ \boxed{ \oint_C\vec H\cdot d\vec l = \int_S\vec J\cdot d\vec A+ \frac{d}{dt}\int_S\vec D\cdot d\vec A } $$
 
 Differential form:
 
-\\[ \boxed{ \nabla\times\vec H = \vec J+\frac{\partial\vec D}{\partial t} } \\]
+$$ \boxed{ \nabla\times\vec H = \vec J+\frac{\partial\vec D}{\partial t} } $$
 
 Meaning: conduction current and changing electric flux density produce a circulating magnetic field.
 
@@ -614,31 +614,31 @@ Meaning: conduction current and changing electric flux density produce a circula
 
 **1. Gauss's law for electricity**
 
-\\[ \nabla\cdot\vec D=\rho_v \\]
+$$ \nabla\cdot\vec D=\rho_v $$
 
 Electric charge produces electric flux.
 
 **2. Gauss's law for magnetism**
 
-\\[ \nabla\cdot\vec B=0 \\]
+$$ \nabla\cdot\vec B=0 $$
 
 There are no isolated magnetic sources in classical EMFT.
 
 **3. Faraday's law**
 
-\\[ \nabla\times\vec E=-\frac{\partial\vec B}{\partial t} \\]
+$$ \nabla\times\vec E=-\frac{\partial\vec B}{\partial t} $$
 
 Changing magnetic fields generate electric fields.
 
 **4. Ampère–Maxwell law**
 
-\\[ \nabla\times\vec H=\vec J+\frac{\partial\vec D}{\partial t} \\]
+$$ \nabla\times\vec H=\vec J+\frac{\partial\vec D}{\partial t} $$
 
 Current and changing electric fields generate magnetic fields.
 
 For linear, isotropic, homogeneous materials:
 
-\\[ \boxed{ \vec D=\epsilon\vec E,\qquad \vec B=\mu\vec H,\qquad \vec J=\sigma\vec E } \\]
+$$ \boxed{ \vec D=\epsilon\vec E,\qquad \vec B=\mu\vec H,\qquad \vec J=\sigma\vec E } $$
 
 These are called constitutive relations.
 
@@ -658,53 +658,53 @@ Let's derive this result.
 
 In a region without free charges or conduction currents:
 
-\\[ \rho_v=0 \\]
+$$ \rho_v=0 $$
 
-\\[ \vec J=0 \\]
+$$ \vec J=0 $$
 
 Maxwell's equations become:
 
-\\[ \nabla\cdot\vec E=0 \\]
+$$ \nabla\cdot\vec E=0 $$
 
-\\[ \nabla\cdot\vec H=0 \\]
+$$ \nabla\cdot\vec H=0 $$
 
-\\[ \nabla\times\vec E = -\mu_0\frac{\partial\vec H}{\partial t} \\]
+$$ \nabla\times\vec E = -\mu_0\frac{\partial\vec H}{\partial t} $$
 
-\\[ \nabla\times\vec H = \epsilon_0\frac{\partial\vec E}{\partial t} \\]
+$$ \nabla\times\vec H = \epsilon_0\frac{\partial\vec E}{\partial t} $$
 
 ### **11.2 Derive the electric-field wave equation**
 
 Start with Faraday's law:
 
-\\[ \nabla\times\vec E = -\mu_0\frac{\partial\vec H}{\partial t} \\]
+$$ \nabla\times\vec E = -\mu_0\frac{\partial\vec H}{\partial t} $$
 
 Take the curl on both sides:
 
-\\[ \nabla\times(\nabla\times\vec E) = -\mu_0\frac{\partial}{\partial t} (\nabla\times\vec H) \\]
+$$ \nabla\times(\nabla\times\vec E) = -\mu_0\frac{\partial}{\partial t} (\nabla\times\vec H) $$
 
 Substitute Ampère–Maxwell law:
 
-\\[ \nabla\times\vec H = \epsilon_0\frac{\partial\vec E}{\partial t} \\]
+$$ \nabla\times\vec H = \epsilon_0\frac{\partial\vec E}{\partial t} $$
 
 Therefore:
 
-\\[ \nabla\times(\nabla\times\vec E) = -\mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} \\]
+$$ \nabla\times(\nabla\times\vec E) = -\mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} $$
 
 Use the vector identity:
 
-\\[ \nabla\times(\nabla\times\vec E) = \nabla(\nabla\cdot\vec E)-\nabla^2\vec E \\]
+$$ \nabla\times(\nabla\times\vec E) = \nabla(\nabla\cdot\vec E)-\nabla^2\vec E $$
 
 Since:
 
-\\[ \nabla\cdot\vec E=0 \\]
+$$ \nabla\cdot\vec E=0 $$
 
 We obtain:
 
-\\[ -\nabla^2\vec E = -\mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} \\]
+$$ -\nabla^2\vec E = -\mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} $$
 
 Therefore:
 
-\\[ \boxed{ \nabla^2\vec E = \mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} } \\]
+$$ \boxed{ \nabla^2\vec E = \mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} } $$
 
 This is the electromagnetic wave equation in free space.
 
@@ -712,11 +712,11 @@ This is the electromagnetic wave equation in free space.
 
 Similarly, starting from Ampère–Maxwell law:
 
-\\[ \nabla\times\vec H = \epsilon_0\frac{\partial\vec E}{\partial t} \\]
+$$ \nabla\times\vec H = \epsilon_0\frac{\partial\vec E}{\partial t} $$
 
 Taking curl and substituting Faraday's law gives:
 
-\\[ \boxed{ \nabla^2\vec H = \mu_0\epsilon_0 \frac{\partial^2\vec H}{\partial t^2} } \\]
+$$ \boxed{ \nabla^2\vec H = \mu_0\epsilon_0 \frac{\partial^2\vec H}{\partial t^2} } $$
 
 Both electric and magnetic fields satisfy wave equations.
 
@@ -724,23 +724,23 @@ Both electric and magnetic fields satisfy wave equations.
 
 The general three-dimensional wave equation is:
 
-\\[ \nabla^2\psi= \frac{1}{v^2} \frac{\partial^2\psi}{\partial t^2} \\]
+$$ \nabla^2\psi= \frac{1}{v^2} \frac{\partial^2\psi}{\partial t^2} $$
 
 Comparing it with the electromagnetic wave equation:
 
-\\[ \nabla^2\vec E= \mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} \\]
+$$ \nabla^2\vec E= \mu_0\epsilon_0 \frac{\partial^2\vec E}{\partial t^2} $$
 
 We get:
 
-\\[ \frac{1}{v^2}=\mu_0\epsilon_0 \\]
+$$ \frac{1}{v^2}=\mu_0\epsilon_0 $$
 
 Therefore:
 
-\\[ \boxed{ v=\frac{1}{\sqrt{\mu_0\epsilon_0}} } \\]
+$$ \boxed{ v=\frac{1}{\sqrt{\mu_0\epsilon_0}} } $$
 
 Substituting the values:
 
-\\[ v\approx3\times10^8\ m/s \\]
+$$ v\approx3\times10^8\ m/s $$
 
 This is the speed of light in vacuum.
 
@@ -758,9 +758,9 @@ This led to one of the most significant conclusions in physics:
 
 For a plane wave propagating along the positive \\(z\\)-axis:
 
-\\[ \vec E=E_0\cos(\omega t-\beta z)\hat x \\]
+$$ \vec E=E_0\cos(\omega t-\beta z)\hat x $$
 
-\\[ \vec H=H_0\cos(\omega t-\beta z)\hat y \\]
+$$ \vec H=H_0\cos(\omega t-\beta z)\hat y $$
 
 Here:
 
@@ -772,11 +772,11 @@ The three directions are mutually perpendicular.
 
 The propagation direction is given by:
 
-\\[ \boxed{\vec E\times\vec H} \\]
+$$ \boxed{\vec E\times\vec H} $$
 
 The ratio between electric and magnetic field amplitudes in free space is:
 
-\\[ \boxed{ \eta_0=\frac{E_0}{H_0} =\sqrt{\frac{\mu_0}{\epsilon_0}} \approx377\ \Omega } \\]
+$$ \boxed{ \eta_0=\frac{E_0}{H_0} =\sqrt{\frac{\mu_0}{\epsilon_0}} \approx377\ \Omega } $$
 
 This is called the intrinsic impedance of free space.
 
@@ -784,19 +784,19 @@ This is called the intrinsic impedance of free space.
 
 The fundamental wave relationships are:
 
-\\[ \boxed{v=f\lambda} \\]
+$$ \boxed{v=f\lambda} $$
 
 In free space:
 
-\\[ c=f\lambda \\]
+$$ c=f\lambda $$
 
 Angular frequency:
 
-\\[ \omega=2\pi f \\]
+$$ \omega=2\pi f $$
 
 Phase constant:
 
-\\[ \boxed{ \beta=\frac{2\pi}{\lambda} =\frac{\omega}{v} } \\]
+$$ \boxed{ \beta=\frac{2\pi}{\lambda} =\frac{\omega}{v} } $$
 
 These relationships are fundamental to antenna dimensions, propagation, resonance and waveguide design.
 
@@ -823,17 +823,17 @@ These are approximate engineering classifications; boundaries vary between refer
 
 The wavelength decreases as frequency increases:
 
-\\[ \lambda=\frac{c}{f} \\]
+$$ \lambda=\frac{c}{f} $$
 
 For example:
 
 At 100 MHz:
 
-\\[ \lambda=\frac{3\times10^8}{100\times10^6} =3\ m \\]
+$$ \lambda=\frac{3\times10^8}{100\times10^6} =3\ m $$
 
 At 2.4 GHz:
 
-\\[ \lambda=\frac{3\times10^8}{2.4\times10^9} =0.125\ m \\]
+$$ \lambda=\frac{3\times10^8}{2.4\times10^9} =0.125\ m $$
 
 Therefore, the wavelength is 12.5 cm.
 
@@ -853,19 +853,19 @@ The important material parameters are:
 
 For a lossless dielectric:
 
-\\[ \boxed{ v=\frac{1}{\sqrt{\mu\epsilon}} } \\]
+$$ \boxed{ v=\frac{1}{\sqrt{\mu\epsilon}} } $$
 
 The refractive index is:
 
-\\[ \boxed{ n=\frac{c}{v} } \\]
+$$ \boxed{ n=\frac{c}{v} } $$
 
 For a nonmagnetic material:
 
-\\[ n\approx\sqrt{\epsilon_r} \\]
+$$ n\approx\sqrt{\epsilon_r} $$
 
 The wavelength inside the medium becomes:
 
-\\[ \boxed{ \lambda=\frac{v}{f} } \\]
+$$ \boxed{ \lambda=\frac{v}{f} } $$
 
 Frequency remains unchanged when a wave crosses a stationary interface, but its velocity and wavelength can change.
 
@@ -873,7 +873,7 @@ Frequency remains unchanged when a wave crosses a stationary interface, but its 
 
 The intrinsic impedance of a lossless medium is:
 
-\\[ \boxed{ \eta=\sqrt{\frac{\mu}{\epsilon}} } \\]
+$$ \boxed{ \eta=\sqrt{\frac{\mu}{\epsilon}} } $$
 
 Thus, the electric-to-magnetic field ratio changes when a wave enters another material.
 
@@ -885,25 +885,25 @@ Some energy may be reflected, while the remaining energy is transmitted.
 
 For normal incidence:
 
-\\[ \boxed{ \Gamma= \frac{\eta_2-\eta_1}{\eta_2+\eta_1} } \\]
+$$ \boxed{ \Gamma= \frac{\eta_2-\eta_1}{\eta_2+\eta_1} } $$
 
 Where \\(\Gamma\\) is the electric-field reflection coefficient.
 
 The transmission coefficient is:
 
-\\[ \boxed{ \tau_E=1+\Gamma = \frac{2\eta_2}{\eta_1+\eta_2} } \\]
+$$ \boxed{ \tau_E=1+\Gamma = \frac{2\eta_2}{\eta_1+\eta_2} } $$
 
 For lossless media, the reflected power fraction is:
 
-\\[ R=|\Gamma|^2 \\]
+$$ R=|\Gamma|^2 $$
 
 The transmitted power fraction is:
 
-\\[ T=\frac{\eta_1}{\eta_2}|\tau_E|^2 \\]
+$$ T=\frac{\eta_1}{\eta_2}|\tau_E|^2 $$
 
 And:
 
-\\[ R+T=1 \\]
+$$ R+T=1 $$
 
 This is important in antenna radomes, microwave interfaces, optical coatings and transmission-line impedance matching.
 
@@ -913,7 +913,7 @@ When an electromagnetic field penetrates a conductor, its amplitude generally de
 
 For a good conductor:
 
-\\[ \boxed{ \delta=\sqrt{\frac{2}{\omega\mu\sigma}} } \\]
+$$ \boxed{ \delta=\sqrt{\frac{2}{\omega\mu\sigma}} } $$
 
 Where \\(\delta\\) is the skin depth.
 
@@ -941,9 +941,9 @@ This is called polarization.
 
 Consider:
 
-\\[ E_x=E_0\cos(\omega t-\beta z) \\]
+$$ E_x=E_0\cos(\omega t-\beta z) $$
 
-\\[ E_y=0 \\]
+$$ E_y=0 $$
 
 The electric field oscillates along a fixed direction.
 
@@ -953,9 +953,9 @@ This is linear polarization.
 
 Consider two perpendicular electric-field components:
 
-\\[ E_x=E_0\cos(\omega t-\beta z) \\]
+$$ E_x=E_0\cos(\omega t-\beta z) $$
 
-\\[ E_y=E_0\sin(\omega t-\beta z) \\]
+$$ E_y=E_0\sin(\omega t-\beta z) $$
 
 The amplitudes are equal and the phase difference is 90 degrees.
 
@@ -988,7 +988,7 @@ Applications include:
 
 For ideal linearly polarized antennas, the polarization mismatch loss is related to the relative angle \\(\psi\\):
 
-\\[ \boxed{ L_p=\cos^2\psi } \\]
+$$ \boxed{ L_p=\cos^2\psi } $$
 
 For example, two ideal linear antennas at 90 degrees have zero coupling in the ideal polarization model.
 
@@ -1000,11 +1000,11 @@ The answer is the Poynting vector.
 
 ### **15.1 Definition**
 
-\\[ \boxed{ \vec S=\vec E\times\vec H } \\]
+$$ \boxed{ \vec S=\vec E\times\vec H } $$
 
 Its unit is:
 
-\\[ W/m^2 \\]
+$$ W/m^2 $$
 
 The direction of \\(\vec S\\) represents the direction of electromagnetic energy flow.
 
@@ -1012,15 +1012,15 @@ The direction of \\(\vec S\\) represents the direction of electromagnetic energy
 
 For a linear, nondispersive medium, the electromagnetic energy density is:
 
-\\[ u=\frac12(\vec E\cdot\vec D+\vec B\cdot\vec H) \\]
+$$ u=\frac12(\vec E\cdot\vec D+\vec B\cdot\vec H) $$
 
 For a linear isotropic medium:
 
-\\[ u=\frac12\epsilon E^2+\frac12\mu H^2 \\]
+$$ u=\frac12\epsilon E^2+\frac12\mu H^2 $$
 
 The Poynting theorem is:
 
-\\[ \boxed{ \nabla\cdot\vec S+ \frac{\partial u}{\partial t} + \vec J\cdot\vec E=0 } \\]
+$$ \boxed{ \nabla\cdot\vec S+ \frac{\partial u}{\partial t} + \vec J\cdot\vec E=0 } $$
 
 It represents conservation of electromagnetic energy.
 
@@ -1091,11 +1091,11 @@ For example, consider a 3 m cable.
 
 If the propagation velocity is approximately:
 
-\\[ v=2\times10^8\ m/s \\]
+$$ v=2\times10^8\ m/s $$
 
 The propagation time is:
 
-\\[ t=\frac{3}{2\times10^8} =15\ ns \\]
+$$ t=\frac{3}{2\times10^8} =15\ ns $$
 
 At sufficiently high frequencies, this delay becomes important.
 
@@ -1120,19 +1120,19 @@ Consider a very small transmission-line section of length \\(\Delta z\\).
 
 Using Kirchhoff's voltage law:
 
-\\[ V(z,t)-V(z+\Delta z,t) = R\Delta z\\,I+ L\Delta z\frac{\partial I}{\partial t} \\]
+$$ V(z,t)-V(z+\Delta z,t) = R\Delta z\\,I+ L\Delta z\frac{\partial I}{\partial t} $$
 
 Divide by \\(\Delta z\\) and take the limit:
 
-\\[ \boxed{ \frac{\partial V}{\partial z} = -RI-L\frac{\partial I}{\partial t} } \\]
+$$ \boxed{ \frac{\partial V}{\partial z} = -RI-L\frac{\partial I}{\partial t} } $$
 
 Similarly, using Kirchhoff's current law:
 
-\\[ I(z,t)-I(z+\Delta z,t) = G\Delta z\\,V+ C\Delta z\frac{\partial V}{\partial t} \\]
+$$ I(z,t)-I(z+\Delta z,t) = G\Delta z\\,V+ C\Delta z\frac{\partial V}{\partial t} $$
 
 Therefore:
 
-\\[ \boxed{ \frac{\partial I}{\partial z} = -GV-C\frac{\partial V}{\partial t} } \\]
+$$ \boxed{ \frac{\partial I}{\partial z} = -GV-C\frac{\partial V}{\partial t} } $$
 
 These are the telegrapher's equations.
 
@@ -1142,15 +1142,15 @@ They form the foundation of transmission-line theory.
 
 For a sinusoidal steady-state signal, the characteristic impedance is:
 
-\\[ \boxed{ Z_0= \sqrt{ \frac{R+j\omega L} {G+j\omega C} } } \\]
+$$ \boxed{ Z_0= \sqrt{ \frac{R+j\omega L} {G+j\omega C} } } $$
 
 For an ideal lossless line:
 
-\\[ R=0,\quad G=0 \\]
+$$ R=0,\quad G=0 $$
 
 Therefore:
 
-\\[ \boxed{ Z_0=\sqrt{\frac{L}{C}} } \\]
+$$ \boxed{ Z_0=\sqrt{\frac{L}{C}} } $$
 
 The characteristic impedance is not simply the resistance of the cable. It is the ratio of voltage to current for a travelling wave.
 
@@ -1158,15 +1158,15 @@ The characteristic impedance is not simply the resistance of the cable. It is th
 
 When a transmission line terminates in a load \\(Z_L\\), a mismatch can cause part of the incident wave to be reflected.
 
-\\[ \boxed{ \Gamma_L= \frac{Z_L-Z_0}{Z_L+Z_0} } \\]
+$$ \boxed{ \Gamma_L= \frac{Z_L-Z_0}{Z_L+Z_0} } $$
 
 If:
 
-\\[ Z_L=Z_0 \\]
+$$ Z_L=Z_0 $$
 
 Then:
 
-\\[ \Gamma_L=0 \\]
+$$ \Gamma_L=0 $$
 
 There is no reflected wave in the ideal matched-line model.
 
@@ -1176,11 +1176,11 @@ Incident and reflected waves combine to produce standing-wave patterns.
 
 The voltage standing-wave ratio is:
 
-\\[ \boxed{ VSWR= \frac{1+|\Gamma|}{1-|\Gamma|} } \\]
+$$ \boxed{ VSWR= \frac{1+|\Gamma|}{1-|\Gamma|} } $$
 
 A perfectly matched line has:
 
-\\[ VSWR=1 \\]
+$$ VSWR=1 $$
 
 A completely reflected wave has an idealized infinite VSWR.
 
@@ -1238,11 +1238,11 @@ There are two fundamental operating modes:
 
 **Transmitting antenna:**
 
-\\[ \text{Electrical signal} \rightarrow \text{Electromagnetic radiation} \\]
+$$ \text{Electrical signal} \rightarrow \text{Electromagnetic radiation} $$
 
 **Receiving antenna:**
 
-\\[ \text{Electromagnetic radiation} \rightarrow \text{Electrical signal} \\]
+$$ \text{Electromagnetic radiation} \rightarrow \text{Electrical signal} $$
 
 [Wireless Communication: Electromagnetic Waves Enable Information Transfer | Dahiru Ohida posted on the topic | LinkedIn](https://images.openai.com/static-rsc-4/pZDQ_ynQ1hIK2FdsNEN9kSRNN_VE9oSVnmMZwuddysmVX-J2XHcQXazgRxlyBasUG6wY7CjiGZkpwZ92ue-SI6UIPLA1mZA5s9TeSxOCUpLqe6bUwRI2f9QMwqMsOSdmVH2aD5h_VIPXkMYXtLUtP46kKFJhDcrnvnrLuNiu8YU?purpose=inline)
 
@@ -1275,9 +1275,9 @@ Assume:
 
 For a short dipole aligned along the \\(z\\)-axis, its far-field components are:
 
-\\[ \boxed{ E\_\theta= j\eta \frac{kI_0l\sin\theta}{4\pi r} e^{-jkr} } \\]
+$$ \boxed{ E\_\theta= j\eta \frac{kI_0l\sin\theta}{4\pi r} e^{-jkr} } $$
 
-\\[ \boxed{ H\_\phi= \frac{E\_\theta}{\eta} } \\]
+$$ \boxed{ H\_\phi= \frac{E\_\theta}{\eta} } $$
 
 Here:
 
@@ -1292,7 +1292,7 @@ These expressions use the \\(e^{j\omega t}\\) time convention.
 
 Notice that:
 
-\\[ E\_\theta\propto\sin\theta \\]
+$$ E\_\theta\propto\sin\theta $$
 
 Radiation is strongest perpendicular to the dipole axis and zero along its axis in the ideal dipole model.
 
@@ -1318,7 +1318,7 @@ Important characteristics include:
 
 Directivity measures how concentrated the radiation is in a particular direction compared with an isotropic radiator.
 
-\\[ \boxed{ D=\frac{4\pi U\_{\max}}{P\_{\text{rad}}} } \\]
+$$ \boxed{ D=\frac{4\pi U\_{\max}}{P\_{\text{rad}}} } $$
 
 Where:
 
@@ -1327,13 +1327,13 @@ Where:
 
 Antenna gain also includes radiation efficiency:
 
-\\[ \boxed{ G=\eta\_{\text{rad}}D } \\]
+$$ \boxed{ G=\eta\_{\text{rad}}D } $$
 
 Where \\(\eta\_{\text{rad}}\\) is radiation efficiency.
 
 Gain is commonly expressed in dBi:
 
-\\[ G\_{\text{dBi}}=10\log\_{10}(G) \\]
+$$ G\_{\text{dBi}}=10\log\_{10}(G) $$
 
 ### **17.7 Radiation resistance**
 
@@ -1343,13 +1343,13 @@ However, its radiation can be represented by an equivalent resistance in its inp
 
 For an ideal Hertzian dipole with uniform current:
 
-\\[ \boxed{ R_r=80\pi^2 \left(\frac{l}{\lambda}\right)^2 } \\]
+$$ \boxed{ R_r=80\pi^2 \left(\frac{l}{\lambda}\right)^2 } $$
 
 This is the radiation resistance for a sufficiently short current element.
 
 For a practical short dipole with approximately triangular current distribution:
 
-\\[ R_r\approx20\pi^2 \left(\frac{l}{\lambda}\right)^2 \\]
+$$ R_r\approx20\pi^2 \left(\frac{l}{\lambda}\right)^2 $$
 
 These formulas should not be interchanged without considering the assumed current distribution.
 
@@ -1359,25 +1359,25 @@ One of the most commonly studied antennas is the half-wave dipole.
 
 Its approximate length is:
 
-\\[ \boxed{ L\approx\frac{\lambda}{2} } \\]
+$$ \boxed{ L\approx\frac{\lambda}{2} } $$
 
 In practice, its physical length is often somewhat shorter because of end effects and construction details.
 
 Using:
 
-\\[ \lambda=\frac{c}{f} \\]
+$$ \lambda=\frac{c}{f} $$
 
 We get:
 
-\\[ L\approx\frac{c}{2f} \\]
+$$ L\approx\frac{c}{2f} $$
 
 A practical approximation for a thin wire dipole is:
 
-\\[ \boxed{ L\_{\text{m}}\approx\frac{143}{f\_{\text{MHz}}} } \\]
+$$ \boxed{ L\_{\text{m}}\approx\frac{143}{f\_{\text{MHz}}} } $$
 
 For a 100 MHz antenna:
 
-\\[ L\approx\frac{143}{100}=1.43\ m \\]
+$$ L\approx\frac{143}{100}=1.43\ m $$
 
 This is the approximate total dipole length, not the length of each arm.
 
@@ -1385,7 +1385,7 @@ This is the approximate total dipole length, not the length of each arm.
 
 An antenna has a complex input impedance:
 
-\\[ \boxed{ Z\_{\text{in}}=R\_{\text{in}}+jX\_{\text{in}} } \\]
+$$ \boxed{ Z\_{\text{in}}=R\_{\text{in}}+jX\_{\text{in}} } $$
 
 The real part represents power dissipation and radiation, while the imaginary part represents reactive energy storage.
 
@@ -1461,11 +1461,11 @@ The phase difference between their signals is \\(\beta d\cos\theta\\), depending
 
 If an additional excitation phase difference \\(\alpha\\) is introduced, the array factor becomes:
 
-\\[ \boxed{ AF(\theta)= 1+e^{j(kd\cos\theta+\alpha)} } \\]
+$$ \boxed{ AF(\theta)= 1+e^{j(kd\cos\theta+\alpha)} } $$
 
 The magnitude is:
 
-\\[ \boxed{ |AF(\theta)|= 2\left| \cos\left( \frac{kd\cos\theta+\alpha}{2} \right) \right| } \\]
+$$ \boxed{ |AF(\theta)|= 2\left| \cos\left( \frac{kd\cos\theta+\alpha}{2} \right) \right| } $$
 
 By changing \\(\alpha\\), we can change the direction of maximum radiation.
 
@@ -1493,7 +1493,7 @@ Once an antenna radiates electromagnetic energy, how can we estimate the power r
 
 The Friis transmission equation provides an ideal free-space relationship.
 
-\\[ \boxed{ P_r= P_tG_tG_r \left(\frac{\lambda}{4\pi R}\right)^2 } \\]
+$$ \boxed{ P_r= P_tG_tG_r \left(\frac{\lambda}{4\pi R}\right)^2 } $$
 
 Where:
 
@@ -1518,19 +1518,19 @@ Consider:
 
 Wavelength:
 
-\\[ \lambda=\frac{3\times10^8}{2.4\times10^9} =0.125\ m \\]
+$$ \lambda=\frac{3\times10^8}{2.4\times10^9} =0.125\ m $$
 
 Therefore:
 
-\\[ P_r= 1\times2\times2 \left( \frac{0.125}{4\pi\times10} \right)^2 \\]
+$$ P_r= 1\times2\times2 \left( \frac{0.125}{4\pi\times10} \right)^2 $$
 
 Approximately:
 
-\\[ \boxed{ P_r=9.9\times10^{-6}\ W } \\]
+$$ \boxed{ P_r=9.9\times10^{-6}\ W } $$
 
 Or:
 
-\\[ P_r\approx9.9\ \mu W \\]
+$$ P_r\approx9.9\ \mu W $$
 
 This demonstrates why antenna gain, wavelength and propagation distance are important in wireless communication link budgets.
 
@@ -1587,7 +1587,7 @@ A metallic waveguide has conducting walls.
 
 For an ideal perfect electric conductor (PEC):
 
-\\[ \boxed{ \vec E\_{\text{tangential}}=0 } \\]
+$$ \boxed{ \vec E\_{\text{tangential}}=0 } $$
 
 The tangential electric field must vanish at the conducting surface.
 
@@ -1607,11 +1607,11 @@ TE means Transverse Electric.
 
 The electric field has no component in the direction of propagation.
 
-\\[ \boxed{E_z=0} \\]
+$$ \boxed{E_z=0} $$
 
 However:
 
-\\[ H_z\neq0 \\]
+$$ H_z\neq0 $$
 
 ### **21.2 Transverse Magnetic (TM) mode**
 
@@ -1619,17 +1619,17 @@ TM means Transverse Magnetic.
 
 The magnetic field has no component in the direction of propagation.
 
-\\[ \boxed{H_z=0} \\]
+$$ \boxed{H_z=0} $$
 
 However:
 
-\\[ E_z\neq0 \\]
+$$ E_z\neq0 $$
 
 ### **21.3 Transverse Electromagnetic (TEM) mode**
 
 For a TEM wave:
 
-\\[ \boxed{ E_z=0,\qquad H_z=0 } \\]
+$$ \boxed{ E_z=0,\qquad H_z=0 } $$
 
 Both electric and magnetic fields are entirely transverse to the propagation direction.
 
@@ -1661,23 +1661,23 @@ We assume a source-free, homogeneous dielectric-filled waveguide and sinusoidal 
 
 The electric field satisfies the Helmholtz equation:
 
-\\[ \boxed{ \nabla^2\vec E+k^2\vec E=0 } \\]
+$$ \boxed{ \nabla^2\vec E+k^2\vec E=0 } $$
 
 Where:
 
-\\[ k=\omega\sqrt{\mu\epsilon} \\]
+$$ k=\omega\sqrt{\mu\epsilon} $$
 
 For fields with dependence:
 
-\\[ e^{j\omega t}e^{-j\beta z} \\]
+$$ e^{j\omega t}e^{-j\beta z} $$
 
 The longitudinal field components satisfy a transverse Helmholtz equation:
 
-\\[ \boxed{ \nabla_t^2\psi+k_c^2\psi=0 } \\]
+$$ \boxed{ \nabla_t^2\psi+k_c^2\psi=0 } $$
 
 Where:
 
-\\[ k_c^2=k^2-\beta^2 \\]
+$$ k_c^2=k^2-\beta^2 $$
 
 Here:
 
@@ -1688,81 +1688,81 @@ Here:
 
 For TE modes:
 
-\\[ E_z=0 \\]
+$$ E_z=0 $$
 
 The longitudinal magnetic field is:
 
-\\[ H_z= H_0 \cos\left(\frac{m\pi x}{a}\right) \cos\left(\frac{n\pi y}{b}\right) e^{-j\beta z} \\]
+$$ H_z= H_0 \cos\left(\frac{m\pi x}{a}\right) \cos\left(\frac{n\pi y}{b}\right) e^{-j\beta z} $$
 
 Where \\(m,n\\) are nonnegative integers, not both zero.
 
 The cutoff wavenumber is:
 
-\\[ \boxed{ k_c= \sqrt{ \left(\frac{m\pi}{a}\right)^2+ \left(\frac{n\pi}{b}\right)^2 } } \\]
+$$ \boxed{ k_c= \sqrt{ \left(\frac{m\pi}{a}\right)^2+ \left(\frac{n\pi}{b}\right)^2 } } $$
 
 ### **22.2 TM modes**
 
 For TM modes:
 
-\\[ H_z=0 \\]
+$$ H_z=0 $$
 
 The longitudinal electric field is:
 
-\\[ E_z= E_0 \sin\left(\frac{m\pi x}{a}\right) \sin\left(\frac{n\pi y}{b}\right) e^{-j\beta z} \\]
+$$ E_z= E_0 \sin\left(\frac{m\pi x}{a}\right) \sin\left(\frac{n\pi y}{b}\right) e^{-j\beta z} $$
 
 For TM modes:
 
-\\[ m,n=1,2,3,\ldots \\]
+$$ m,n=1,2,3,\ldots $$
 
 The cutoff wavenumber has the same mathematical form:
 
-\\[ \boxed{ k_c= \sqrt{ \left(\frac{m\pi}{a}\right)^2+ \left(\frac{n\pi}{b}\right)^2 } } \\]
+$$ \boxed{ k_c= \sqrt{ \left(\frac{m\pi}{a}\right)^2+ \left(\frac{n\pi}{b}\right)^2 } } $$
 
 ### **22.3 Cutoff frequency**
 
 Propagation is possible when:
 
-\\[ \beta=\sqrt{k^2-k_c^2} \\]
+$$ \beta=\sqrt{k^2-k_c^2} $$
 
 For a propagating mode:
 
-\\[ k>k_c \\]
+$$ k>k_c $$
 
 At cutoff:
 
-\\[ k=k_c \\]
+$$ k=k_c $$
 
 Since:
 
-\\[ k=\omega\sqrt{\mu\epsilon} \\]
+$$ k=\omega\sqrt{\mu\epsilon} $$
 
 The cutoff angular frequency is:
 
-\\[ \omega_c=\frac{k_c}{\sqrt{\mu\epsilon}} \\]
+$$ \omega_c=\frac{k_c}{\sqrt{\mu\epsilon}} $$
 
 Therefore:
 
-\\[ \boxed{ f_c= \frac{1}{2\sqrt{\mu\epsilon}} \sqrt{ \left(\frac{m}{a}\right)^2+ \left(\frac{n}{b}\right)^2 } } \\]
+$$ \boxed{ f_c= \frac{1}{2\sqrt{\mu\epsilon}} \sqrt{ \left(\frac{m}{a}\right)^2+ \left(\frac{n}{b}\right)^2 } } $$
 
 For an air-filled rectangular waveguide:
 
-\\[ \boxed{ f_c= \frac{c}{2} \sqrt{ \left(\frac{m}{a}\right)^2+ \left(\frac{n}{b}\right)^2 } } \\]
+$$ \boxed{ f_c= \frac{c}{2} \sqrt{ \left(\frac{m}{a}\right)^2+ \left(\frac{n}{b}\right)^2 } } $$
 
 ### **22.4 Dominant mode: TE10**
 
 For a rectangular waveguide with:
 
-\\[ a>b \\]
+$$ a>b $$
 
 The dominant mode is generally TE10.
 
 It has:
 
-\\[ m=1,\qquad n=0 \\]
+$$ m=1,\qquad n=0 $$
 
 Therefore:
 
-\\[ \boxed{ f\_{c,10}=\frac{c}{2a} } \\]
+$$ \boxed{ f\_{c,10}=\frac{c}{2a} } $$
 
 This is the lowest cutoff frequency of a conventional rectangular hollow waveguide.
 
@@ -1770,17 +1770,17 @@ This is the lowest cutoff frequency of a conventional rectangular hollow wavegui
 
 Consider an air-filled rectangular waveguide:
 
-\\[ a=4\ cm=0.04\ m \\]
+$$ a=4\ cm=0.04\ m $$
 
-\\[ b=2\ cm=0.02\ m \\]
+$$ b=2\ cm=0.02\ m $$
 
 For TE10:
 
-\\[ f\_{c,10}=\frac{3\times10^8}{2(0.04)} \\]
+$$ f\_{c,10}=\frac{3\times10^8}{2(0.04)} $$
 
 Therefore:
 
-\\[ \boxed{ f\_{c,10}=3.75\ GHz } \\]
+$$ \boxed{ f\_{c,10}=3.75\ GHz } $$
 
 The waveguide cannot support propagating TE10 waves below this frequency in the ideal model.
 
@@ -1792,19 +1792,19 @@ However, higher-order modes must also be considered when determining the single-
 
 The propagation constant is:
 
-\\[ \boxed{ \beta=\sqrt{k^2-k_c^2} } \\]
+$$ \boxed{ \beta=\sqrt{k^2-k_c^2} } $$
 
 The guide wavelength is:
 
-\\[ \boxed{ \lambda_g=\frac{2\pi}{\beta} } \\]
+$$ \boxed{ \lambda_g=\frac{2\pi}{\beta} } $$
 
 For a hollow rectangular waveguide:
 
-\\[ \boxed{ \lambda_g= \frac{\lambda} {\sqrt{1-(f_c/f)^2}} } \\]
+$$ \boxed{ \lambda_g= \frac{\lambda} {\sqrt{1-(f_c/f)^2}} } $$
 
 Notice:
 
-\\[ \lambda_g>\lambda \\]
+$$ \lambda_g>\lambda $$
 
 For propagating modes.
 
@@ -1814,23 +1814,23 @@ The guide wavelength is different from the free-space wavelength because the wav
 
 Phase velocity:
 
-\\[ \boxed{ v_p=\frac{\omega}{\beta} } \\]
+$$ \boxed{ v_p=\frac{\omega}{\beta} } $$
 
 Group velocity:
 
-\\[ \boxed{ v_g=\frac{d\omega}{d\beta} } \\]
+$$ \boxed{ v_g=\frac{d\omega}{d\beta} } $$
 
 For an ideal hollow waveguide filled with a homogeneous lossless medium:
 
-\\[ \boxed{ v_p=\frac{v}{\sqrt{1-(f_c/f)^2}} } \\]
+$$ \boxed{ v_p=\frac{v}{\sqrt{1-(f_c/f)^2}} } $$
 
-\\[ \boxed{ v_g=v\sqrt{1-(f_c/f)^2} } \\]
+$$ \boxed{ v_g=v\sqrt{1-(f_c/f)^2} } $$
 
 Where \\(v=1/\sqrt{\mu\epsilon}\\).
 
 An interesting result is:
 
-\\[ \boxed{v_pv_g=v^2} \\]
+$$ \boxed{v_pv_g=v^2} $$
 
 For a lossless hollow waveguide with this dispersion relation.
 
@@ -1900,7 +1900,7 @@ S-parameters describe how power waves interact with a microwave network.
 
 For a two-port network:
 
-\\[ \begin{bmatrix} b_1\\\b_2 \end{bmatrix} = \begin{bmatrix} S\_{11}&S\_{12}\\\ S\_{21}&S\_{22} \end{bmatrix} \begin{bmatrix} a_1\\\a_2 \end{bmatrix} \\]
+$$ \begin{bmatrix} b_1\\\b_2 \end{bmatrix} = \begin{bmatrix} S\_{11}&S\_{12}\\\ S\_{21}&S\_{22} \end{bmatrix} \begin{bmatrix} a_1\\\a_2 \end{bmatrix} $$
 
 Where:
 

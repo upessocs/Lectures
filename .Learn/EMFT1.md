@@ -21,27 +21,27 @@ James Clerk Maxwell formulated his electromagnetic field theory in the 1860s, mo
 
 In SI units,
 
-\[
+$
 \nabla \cdot \mathbf{D} = \rho,
-\]
+$
 
-\[
+$
 \nabla \cdot \mathbf{B} = 0,
-\]
+$
 
-\[
+$
 \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t},
-\]
+$
 
-\[
+$
 \nabla \times \mathbf{H} = \mathbf{J} + \frac{\partial \mathbf{D}}{\partial t}.
-\]
+$
 
 The term \(\partial \mathbf{D}/\partial t\) is the displacement current. Without it, Ampère’s law would be inconsistent with charge conservation. Taking the divergence of \(\nabla \times \mathbf{H}\) gives
 
-\[
+$
 0 = \nabla \cdot \mathbf{J} + \frac{\partial \rho}{\partial t},
-\]
+$
 
 which is exactly the continuity equation.
 
@@ -49,9 +49,9 @@ which is exactly the continuity equation.
 
 In linear media,
 
-\[
+$
 \mathbf{D} = \epsilon \mathbf{E}, \qquad \mathbf{B} = \mu \mathbf{H}, \qquad \mathbf{J} = \sigma \mathbf{E}.
-\]
+$
 
 In vacuum, \(\epsilon = \epsilon_0\), \(\mu = \mu_0\), and \(c = 1/\sqrt{\mu_0\epsilon_0}\).
 
@@ -61,61 +61,61 @@ In vacuum, \(\epsilon = \epsilon_0\), \(\mu = \mu_0\), and \(c = 1/\sqrt{\mu_0\e
 
 In free space with no charges or currents (\(\rho = 0\), \(\mathbf{J} = 0\)), Maxwell’s equations become
 
-\[
+$
 \nabla \cdot \mathbf{E} = 0,\quad
 \nabla \cdot \mathbf{B} = 0,
-\]
+$
 
-\[
+$
 \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t},\quad
 \nabla \times \mathbf{B} = \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t}.
-\]
+$
 
 Take the curl of the \(\mathbf{E}\) equation:
 
-\[
+$
 \nabla \times (\nabla \times \mathbf{E})
 =
 -\frac{\partial}{\partial t}(\nabla \times \mathbf{B}).
-\]
+$
 
 Using the vector identity
 
-\[
+$
 \nabla \times (\nabla \times \mathbf{E})
 =
 \nabla(\nabla \cdot \mathbf{E}) - \nabla^2 \mathbf{E},
-\]
+$
 
 and \(\nabla \cdot \mathbf{E} = 0\), we obtain
 
-\[
+$
 -\nabla^2 \mathbf{E}
 =
 -\mu_0\epsilon_0 \frac{\partial^2 \mathbf{E}}{\partial t^2}.
-\]
+$
 
 Thus
 
-\[
+$
 \nabla^2 \mathbf{E}
 -
 \frac{1}{c^2}\frac{\partial^2 \mathbf{E}}{\partial t^2}
 =
 0,
-\]
+$
 
 where
 
-\[
+$
 c = \frac{1}{\sqrt{\mu_0\epsilon_0}}.
-\]
+$
 
 The same equation holds for \(\mathbf{B}\). The general one-dimensional solution is
 
-\[
+$
 \mathbf{E}(z,t) = \mathbf{E}_0 f(z - ct) + \mathbf{E}_1 g(z + ct),
-\]
+$
 
 representing forward and backward waves.
 
@@ -133,17 +133,17 @@ John Henry Poynting formulated his theorem in 1884. It is the electromagnetic en
 
 Start with
 
-\[
+$
 \nabla \times \mathbf{H} = \mathbf{J} + \frac{\partial \mathbf{D}}{\partial t},
-\]
+$
 
-\[
+$
 \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}.
-\]
+$
 
 Dot the first with \(\mathbf{E}\) and the second with \(\mathbf{H}\), then subtract:
 
-\[
+$
 \mathbf{E} \cdot (\nabla \times \mathbf{H})
 -
 \mathbf{H} \cdot (\nabla \times \mathbf{E})
@@ -153,21 +153,21 @@ Dot the first with \(\mathbf{E}\) and the second with \(\mathbf{H}\), then subtr
 \mathbf{E} \cdot \frac{\partial \mathbf{D}}{\partial t}
 +
 \mathbf{H} \cdot \frac{\partial \mathbf{B}}{\partial t}.
-\]
+$
 
 Using
 
-\[
+$
 \nabla \cdot (\mathbf{E} \times \mathbf{H})
 =
 \mathbf{H} \cdot (\nabla \times \mathbf{E})
 -
 \mathbf{E} \cdot (\nabla \times \mathbf{H}),
-\]
+$
 
 we get
 
-\[
+$
 -\nabla \cdot (\mathbf{E} \times \mathbf{H})
 =
 \mathbf{E} \cdot \mathbf{J}
@@ -178,38 +178,38 @@ we get
 +
 \frac{1}{2}\mu H^2
 \right).
-\]
+$
 
 Define the **Poynting vector**
 
-\[
+$
 \boxed{\mathbf{S} = \mathbf{E} \times \mathbf{H}}
 \quad (\text{W/m}^2),
-\]
+$
 
 and the electromagnetic energy density
 
-\[
+$
 u = \frac{1}{2}\epsilon E^2 + \frac{1}{2}\mu H^2.
-\]
+$
 
 Then
 
-\[
+$
 \frac{\partial u}{\partial t} + \nabla \cdot \mathbf{S}
 =
 -\mathbf{J} \cdot \mathbf{E}.
-\]
+$
 
 The right-hand side is the power delivered to charges. Integrating over a volume \(V\),
 
-\[
+$
 -\frac{d}{dt}\int_V u\,dV
 =
 \oint_{\partial V} \mathbf{S} \cdot d\mathbf{A}
 +
 \int_V \mathbf{J} \cdot \mathbf{E}\,dV.
-\]
+$
 
 This states that the rate of decrease of stored electromagnetic energy equals the power flowing out through the surface plus the Ohmic losses inside.
 
@@ -217,11 +217,11 @@ This states that the rate of decrease of stored electromagnetic energy equals th
 
 For time-harmonic fields, the time-averaged power density is
 
-\[
+$
 \langle \mathbf{S} \rangle
 =
 \frac{1}{2}\operatorname{Re}(\mathbf{E} \times \mathbf{H}^*).
-\]
+$
 
 ### Use cases
 
@@ -244,29 +244,29 @@ Model the line with per-unit-length parameters:
 
 Consider a short segment \(\Delta z\). Kirchhoff’s voltage law gives
 
-\[
+$
 V(z+\Delta z,t) - V(z,t)
 =
 -R\Delta z\, I(z,t)
 -
 L\Delta z\, \frac{\partial I(z,t)}{\partial t}.
-\]
+$
 
 Divide by \(\Delta z\) and let \(\Delta z \to 0\):
 
-\[
+$
 \frac{\partial V}{\partial z}
 =
 -RI - L\frac{\partial I}{\partial t}.
-\]
+$
 
 Similarly, Kirchhoff’s current law gives
 
-\[
+$
 \frac{\partial I}{\partial z}
 =
 -GV - C\frac{\partial V}{\partial t}.
-\]
+$
 
 These are the **telegrapher’s equations**.
 
@@ -274,7 +274,7 @@ These are the **telegrapher’s equations**.
 
 Differentiate the voltage equation with respect to \(z\) and substitute the current equation:
 
-\[
+$
 \frac{\partial^2 V}{\partial z^2}
 =
 LC\frac{\partial^2 V}{\partial t^2}
@@ -282,27 +282,27 @@ LC\frac{\partial^2 V}{\partial t^2}
 (RC + GL)\frac{\partial V}{\partial t}
 +
 RG\,V.
-\]
+$
 
 For a lossless line (\(R = G = 0\)),
 
-\[
+$
 \frac{\partial^2 V}{\partial z^2}
 =
 LC\frac{\partial^2 V}{\partial t^2}.
-\]
+$
 
 The wave propagates with speed
 
-\[
+$
 v_p = \frac{1}{\sqrt{LC}}.
-\]
+$
 
 The characteristic impedance is
 
-\[
+$
 Z_0 = \sqrt{\frac{L}{C}}.
-\]
+$
 
 ### Use cases
 
@@ -318,13 +318,13 @@ Lord Rayleigh published a theoretical analysis of electromagnetic wave propagati
 
 Consider a rectangular waveguide with width \(a\) and height \(b\), filled with a dielectric \((\epsilon,\mu)\). Assume propagation in the \(z\) direction:
 
-\[
+$
 \mathbf{E}(x,y,z) = \mathbf{E}(x,y)e^{-j\beta z}.
-\]
+$
 
 The transverse fields satisfy
 
-\[
+$
 \left(
 \frac{\partial^2}{\partial x^2}
 +
@@ -333,38 +333,38 @@ The transverse fields satisfy
 k_c^2
 \right)
 E_z(x,y) = 0,
-\]
+$
 
 where
 
-\[
+$
 k_c^2 = k^2 - \beta^2,
 \qquad
 k = \omega\sqrt{\mu\epsilon}.
-\]
+$
 
 For **TE modes** (\(E_z = 0\), \(H_z \neq 0\)),
 
-\[
+$
 H_z(x,y)
 =
 H_0 \cos\left(\frac{m\pi x}{a}\right)
 \cos\left(\frac{n\pi y}{b}\right).
-\]
+$
 
 The boundary conditions require
 
-\[
+$
 k_c^2
 =
 \left(\frac{m\pi}{a}\right)^2
 +
 \left(\frac{n\pi}{b}\right)^2.
-\]
+$
 
 The **cutoff frequency** is
 
-\[
+$
 \boxed{
 f_{c,mn}
 =
@@ -375,21 +375,21 @@ f_{c,mn}
 \left(\frac{n}{b}\right)^2
 }
 }
-\]
+$
 
 for both TE and TM modes.
 
 The **dominant mode** is TE\(_{10}\) (\(m=1, n=0\)), with the lowest cutoff:
 
-\[
+$
 f_{c,10} = \frac{1}{2a\sqrt{\mu\epsilon}}.
-\]
+$
 
 Below cutoff, the wave is evanescent; above cutoff, it propagates with phase constant
 
-\[
+$
 \beta = \sqrt{k^2 - k_c^2}.
-\]
+$
 
 ### Use cases
 
@@ -405,22 +405,22 @@ An antenna converts guided waves into free-space radiation, and vice versa. The 
 
 For a thin dipole of length \(l = \lambda/2\) with a sinusoidal current distribution, the far-field electric field is
 
-\[
+$
 E_\theta \propto
 \frac{\cos\left(\frac{\pi}{2}\cos\theta\right)}{\sin\theta}.
-\]
+$
 
 The radiation resistance is approximately
 
-\[
+$
 R_{\text{rad}} \approx 73\,\Omega.
-\]
+$
 
 The directivity is
 
-\[
+$
 D = 1.64 \quad (\approx 2.15\text{ dBi}).
-\]
+$
 
 These results come from integrating the radiated power density over the sphere.
 
@@ -428,45 +428,45 @@ These results come from integrating the radiated power density over the sphere.
 
 The gain \(G(\theta,\phi)\) includes losses:
 
-\[
+$
 G(\theta,\phi) = e_{\text{cd}} D(\theta,\phi),
-\]
+$
 
 where \(e_{\text{cd}}\) is the radiation efficiency. The effective aperture \(A_e\) is related to gain by
 
-\[
+$
 A_e = \frac{\lambda^2}{4\pi}G.
-\]
+$
 
 ### Friis transmission equation
 
 The Friis equation relates received power \(P_R\) to transmitted power \(P_T\) for two antennas separated by a distance \(R\) in the far field:
 
-\[
+$
 \boxed{
 \frac{P_R}{P_T}
 =
 G_T G_R
 \left(\frac{\lambda}{4\pi R}\right)^2
 }
-\]
+$
 
 where \(G_T\) and \(G_R\) are the gains of the transmitting and receiving antennas.
 
 The derivation combines the power density radiated by the transmitting antenna,
 
-\[
+$
 S = \frac{P_T G_T}{4\pi R^2},
-\]
+$
 
 with the effective aperture of the receiving antenna,
 
-\[
+$
 P_R = S A_{eR}
 =
 \frac{P_T G_T}{4\pi R^2}
 \frac{\lambda^2 G_R}{4\pi}.
-\]
+$
 
 Rearranging gives the Friis equation.
 
@@ -480,7 +480,7 @@ Antennas are used in every wireless system: cellular, Wi-Fi, satellite, radar, r
 
 The conceptual chain is:
 
-\[
+$
 \text{Maxwell’s equations}
 \rightarrow
 \text{Wave equation}
@@ -494,7 +494,7 @@ The conceptual chain is:
 \text{Antennas}
 \rightarrow
 \text{Friis link budget}.
-\]
+$
 
 A compact map:
 
