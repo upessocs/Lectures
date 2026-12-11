@@ -1,5 +1,5 @@
 ./
-./L49 Real-Time Communication WebSockets, Sockets.io Mo=icroservices Architecture.md
+./L49 Real-Time Communication WebSockets, Sockets.io Microservices Architecture.md
 ./L52 Service Discovery and Registration, Microservices Communication REST, and messaging async.md
 ./L55 Serverless Architecture FaaS, AWS Lambda, Event-Driven Serverless.md
 ./L58 Performance Profiling.md

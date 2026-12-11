@@ -5,10 +5,14 @@
 ./Django-bonsai.md
 ./Django_by_ornith.md
 ./Django n DRF - A Complete Beginner's Guide.md
+./EMFT1.md
+./EMFT2.md
 ./Learn MCP.md
 ./n8n roadmap.md
 ./Nix Development Environments.md
 ./PyRunner.md
 ./SQL_databases_v1.md
 ./SQL_databases_v2.md
+./SS1.md
+./SS2.md
 ./The Complete Harness and Skills Tutorial.md
